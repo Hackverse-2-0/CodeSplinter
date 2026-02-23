@@ -26,7 +26,7 @@ export default function Index() {
 
   // Redirect if already logged in
   if (user && profile) {
-    const dest = profile.role === "farmer" ? "/register-animal" : profile.role === "panchayat" ? "/dashboard" : "/vet-alerts";
+    const dest = profile.role === "farmer" ? "/farmer" : profile.role === "panchayat" ? "/dashboard" : "/vet-alerts";
     navigate(dest, { replace: true });
   }
 

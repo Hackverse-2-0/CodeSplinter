@@ -16,7 +16,7 @@ export default function Navbar() {
 
   const roleLinks = {
     farmer: [
-      { to: "/register-animal", label: "Register Animal / पशु पंजीकरण" },
+      { to: "/farmer", label: "🏠 मेरा डेशबोर्ड" },
     ],
     panchayat: [
       { to: "/dashboard", label: "Dashboard / डैशबोर्ड" },
